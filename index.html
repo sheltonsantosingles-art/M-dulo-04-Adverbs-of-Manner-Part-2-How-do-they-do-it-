@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adverbs of Manner · Part 2 · Protocolo do Inglês</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --terra: #C4622A;
+  --rosa: #E8C4B8;
+  --azul: #3D5A80;
+  --mostarda: #D4883A;
+  --verde: #7A9E8A;
+  --cinza: #B8C4CC;
+  --fundo: #F5F0E8;
+  --preto: #1A1A1A;
+  --cinza-texto: #6B7280;
+  --branco: #FFFFFF;
+
+  /* character colors */
+  --wed: #1a1a2e;
+  --wed-acc: #c084fc;
+  --dodo: #f59e0b;
+  --dodo-acc: #78350f;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--fundo);
+  color: var(--preto);
+  min-height: 100vh;
+}
+
+/* ── NAV ── */
+nav {
+  background: var(--azul);
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center;
+  padding: 0 1.5rem; height: 52px;
+  gap: 1rem; overflow-x: auto;
+}
+nav a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  white-space: nowrap; padding: 0.25rem 0;
+  transition: color 0.15s;
+  border-bottom: 2px solid transparent;
+}
+nav a:hover { color: #fff; }
+.nav-brand {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem; color: #fff;
+  margin-right: auto; white-space: nowrap; flex-shrink: 0;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--wed);
+  color: #fff;
+  padding: 3.5rem 2rem 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(192,132,252,0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 50%, rgba(245,158,11,0.1) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--wed-acc);
+  margin-bottom: 0.75rem;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 1.05; margin-bottom: 0.5rem;
+}
+.hero h1 em { font-style: italic; color: var(--wed-acc); }
+.hero-sub {
+  font-size: 1rem; color: rgba(255,255,255,0.65);
+  max-width: 480px; margin: 0 auto 2rem; line-height: 1.6;
+}
+.hero-chars {
+  display: flex; justify-content: center; gap: 1rem;
+  flex-wrap: wrap;
+}
+.char-badge {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 30px; padding: 0.4rem 1rem;
+  font-size: 0.85rem; font-weight: 600;
+}
+.char-badge .dot {
+  width: 8px; height: 8px; border-radius: 50%;
+}
+.dot-wed { background: var(--wed-acc); }
+.dot-dodo { background: var(--dodo); }
+
+/* ── SECTIONS ── */
+.section {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.section-header {
+  margin-bottom: 2rem;
+}
+.eyebrow {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--terra);
+  margin-bottom: 0.4rem;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.9rem; color: var(--azul); line-height: 1.2;
+}
+.section-desc {
+  font-size: 0.92rem; color: var(--cinza-texto);
+  margin-top: 0.4rem; line-height: 1.6;
+}
+
+/* ── VIDEO CARDS ── */
+.clip-card {
+  border-radius: 16px; overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.clip-header {
+  padding: 1rem 1.25rem;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.clip-header.wed-style { background: var(--wed); }
+.clip-header.dodo-style { background: var(--dodo-acc); }
+.clip-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.1rem; color: #fff;
+}
+.clip-meta { font-size: 0.75rem; color: rgba(255,255,255,0.6); margin-top: 0.1rem; }
+.clip-tag {
+  margin-left: auto; font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.22rem 0.65rem; border-radius: 20px; white-space: nowrap;
+}
+.tag-wed { background: var(--wed-acc); color: #fff; }
+.tag-dodo { background: var(--dodo); color: var(--dodo-acc); }
+
+.video-wrap {
+  position: relative; padding-bottom: 56.25%; height: 0;
+  background: #000;
+}
+.video-wrap iframe {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  border: none;
+}
+
+.clip-body { padding: 1.25rem; background: var(--branco); }
+.clip-task {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--terra); margin-bottom: 0.75rem;
+}
+
+/* ── ADVERB CHIPS ── */
+.adverb-chips {
+  display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem;
+}
+.chip {
+  border-radius: 20px; padding: 0.3rem 0.85rem;
+  font-size: 0.85rem; font-weight: 600;
+  cursor: default;
+}
+.chip-wed { background: #f3e8ff; color: #6b21a8; }
+.chip-dodo { background: #fef3c7; color: var(--dodo-acc); }
+
+/* ── LAYERED QUESTIONS ── */
+.q-section-label {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--cinza-texto);
+  margin-bottom: 0.75rem;
+}
+.q-card {
+  background: var(--branco);
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 0.9rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.q-base {
+  padding: 1rem 1.25rem;
+  display: flex; align-items: flex-start; gap: 0.75rem;
+}
+.q-level-badge {
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 0.22rem 0.6rem;
+  border-radius: 20px; white-space: nowrap; margin-top: 0.15rem; flex-shrink: 0;
+}
+.badge-green { background: #d1fae5; color: #065f46; }
+.badge-yellow { background: #fef3c7; color: #92400e; }
+.badge-red { background: #fee2e2; color: #991b1b; }
+
+.q-text {
+  font-size: 1rem; color: var(--preto); line-height: 1.5; flex: 1;
+}
+.q-layers { border-top: 1px solid var(--fundo); }
+.q-layer {
+  padding: 0.75rem 1.25rem;
+  display: flex; align-items: flex-start; gap: 0.75rem;
+  border-bottom: 1px solid var(--fundo);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.q-layer:last-child { border-bottom: none; }
+.q-layer:hover { background: #fafaf8; }
+.q-layer-text { font-size: 0.9rem; color: var(--cinza-texto); flex: 1; line-height: 1.5; }
+.q-layer.hidden-layer .q-layer-text {
+  color: transparent;
+  background: var(--cinza);
+  border-radius: 4px;
+  user-select: none;
+}
+.q-layer.revealed .q-layer-text { color: var(--cinza-texto); background: none; }
+.reveal-hint {
+  font-size: 0.68rem; color: var(--cinza); white-space: nowrap; margin-top: 0.15rem;
+}
+
+/* ── COMPARE SECTION ── */
+.compare-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.compare-card {
+  border-radius: 14px; padding: 1.25rem;
+  border-top: 4px solid;
+}
+.compare-card.wed-card {
+  background: #faf5ff; border-color: var(--wed-acc);
+}
+.compare-card.dodo-card {
+  background: #fffbeb; border-color: var(--dodo);
+}
+.compare-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.1rem; margin-bottom: 0.75rem;
+}
+.compare-card.wed-card .compare-name { color: #6b21a8; }
+.compare-card.dodo-card .compare-name { color: var(--dodo-acc); }
+.compare-adverbs {
+  list-style: none; display: flex; flex-direction: column; gap: 0.4rem;
+}
+.compare-adverbs li {
+  font-size: 0.88rem; color: var(--preto);
+  padding-left: 0.75rem; position: relative;
+}
+.compare-adverbs li::before {
+  content: '→'; position: absolute; left: 0;
+  font-weight: 700;
+}
+.wed-card .compare-adverbs li::before { color: var(--wed-acc); }
+.dodo-card .compare-adverbs li::before { color: var(--dodo); }
+
+/* ── HOT SEAT ── */
+.hot-seat-area {
+  background: var(--branco);
+  border-radius: 16px; padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  margin-bottom: 1.5rem;
+}
+.character-selector {
+  display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap;
+}
+.char-btn {
+  flex: 1; min-width: 120px; padding: 0.75rem 1rem;
+  border-radius: 12px; border: 2px solid var(--cinza);
+  background: var(--branco); cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem; font-weight: 600;
+  transition: all 0.15s; text-align: center;
+}
+.char-btn:hover { border-color: var(--azul); }
+.char-btn.active-wed { background: var(--wed); color: #fff; border-color: var(--wed); }
+.char-btn.active-dodo { background: var(--dodo-acc); color: #fff; border-color: var(--dodo-acc); }
+.char-btn.active-you { background: var(--azul); color: #fff; border-color: var(--azul); }
+
+.hot-seat-questions { display: flex; flex-direction: column; gap: 0.6rem; }
+.hs-q {
+  background: var(--fundo); border-radius: 10px;
+  padding: 0.85rem 1rem; font-size: 0.92rem;
+  color: var(--preto); line-height: 1.5;
+}
+
+/* ── MY LIFE CARDS ── */
+.mylife-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.9rem; margin-bottom: 1.5rem;
+}
+.mylife-card {
+  background: var(--branco); border-radius: 14px; padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border-left: 4px solid var(--terra);
+  cursor: pointer; transition: transform 0.15s, box-shadow 0.15s;
+}
+.mylife-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.1); }
+.mylife-emoji { font-size: 1.75rem; margin-bottom: 0.5rem; }
+.mylife-q { font-size: 0.95rem; color: var(--preto); line-height: 1.5; margin-bottom: 0.5rem; }
+.mylife-layers { display: none; flex-direction: column; gap: 0.4rem; margin-top: 0.6rem; }
+.mylife-card.open .mylife-layers { display: flex; }
+.mylife-layer {
+  font-size: 0.82rem; color: var(--cinza-texto);
+  padding-left: 0.75rem; position: relative; line-height: 1.4;
+}
+.mylife-layer::before { content: '›'; position: absolute; left: 0; color: var(--terra); }
+.mylife-open-hint {
+  font-size: 0.7rem; color: var(--cinza); font-weight: 600;
+  letter-spacing: 0.05em; text-transform: uppercase; margin-top: 0.4rem;
+}
+.mylife-card.open .mylife-open-hint { display: none; }
+
+/* ── REAL TALK ── */
+.real-talk {
+  background: var(--azul); border-radius: 20px;
+  padding: 2rem; color: #fff; margin-bottom: 2rem;
+}
+.real-talk-eyebrow {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--rosa); margin-bottom: 0.5rem;
+}
+.real-talk h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem; margin-bottom: 0.75rem;
+}
+.real-talk-desc {
+  font-size: 0.92rem; color: rgba(255,255,255,0.75);
+  margin-bottom: 1.5rem; line-height: 1.6;
+}
+.model-answer {
+  background: rgba(255,255,255,0.08);
+  border-left: 3px solid var(--rosa);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+  font-size: 0.92rem; line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1rem;
+}
+.model-answer strong { color: var(--rosa); }
+.chunks-row {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;
+}
+.chunk-pill {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px; padding: 0.3rem 0.85rem;
+  font-size: 0.82rem; font-weight: 600; color: #fff;
+}
+
+/* ── INFO BOX ── */
+.info-box {
+  background: #edf4fb; border-left: 3px solid var(--azul);
+  border-radius: 0 10px 10px 0; padding: 0.85rem 1.1rem;
+  font-size: 0.88rem; color: var(--preto); line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.warn-box {
+  background: #fffbeb; border-left: 3px solid var(--mostarda);
+  border-radius: 0 10px 10px 0; padding: 0.85rem 1.1rem;
+  font-size: 0.88rem; color: var(--preto); line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* ── DIVIDER ── */
+hr.section-divider {
+  border: none; border-top: 1px solid var(--cinza);
+  margin: 0.5rem 0 2.5rem; opacity: 0.4;
+}
+
+/* ── FOOTER ── */
+footer {
+  text-align: center; padding: 2rem 1.5rem;
+  font-size: 0.8rem; color: var(--cinza-texto);
+  border-top: 1px solid var(--cinza);
+}
+
+@media (max-width: 580px) {
+  .compare-grid { grid-template-columns: 1fr; }
+  .mylife-grid { grid-template-columns: 1fr; }
+  .section { padding: 2rem 1rem; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">Protocolo do Inglês</span>
+  <a href="#clips">🎬 Clips</a>
+  <a href="#warmup">🔥 Warm Up</a>
+  <a href="#clips">🎬 Clips</a>
+  <a href="#compare">⚡ Compare</a>
+  <a href="#hotseat">🔥 Hot Seat</a>
+  <a href="#mylife">💬 My Life</a>
+  <a href="#realtalk">🎯 Real Talk</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-eyebrow">Módulo 04 · Adverbs of Manner · Part 2</p>
+  <h1>How do they <em>do</em> it?</h1>
+  <p class="hero-sub">Dois mundos opostos. Os mesmos advérbios. Conversação em camadas — responda no seu nível e continue se quiser.</p>
+  <div class="hero-chars">
+    <span class="char-badge"><span class="dot dot-wed"></span> Wednesday Addams</span>
+    <span class="char-badge"><span class="dot dot-dodo"></span> Ice Age Dodos</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- WARM UP -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="warmup">
+  <div class="section-header">
+    <p class="eyebrow">Warm Up · Quick Review</p>
+    <h2 class="section-title">Before we start — let's remember!</h2>
+    <p class="section-desc">Três pontos rápidos para aquecer. Leia, relembre e tire suas dúvidas antes de começar a conversa.</p>
+  </div>
+
+  <!-- DÚVIDA 1 — FORMAÇÃO -->
+  <div style="background:var(--branco);border-radius:16px;overflow:hidden;margin-bottom:1.25rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+    <div style="background:var(--azul);padding:0.85rem 1.25rem;display:flex;align-items:center;gap:0.75rem;">
+      <span style="font-size:1.2rem;">1️⃣</span>
+      <span style="font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff;">How to form an adverb</span>
+      <span style="margin-left:auto;background:rgba(255,255,255,0.15);color:#fff;font-size:0.62rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.2rem 0.65rem;border-radius:20px;">adjective → adverb</span>
+    </div>
+    <div style="padding:1.25rem;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.75rem;margin-bottom:1rem;">
+
+        <div style="background:var(--fundo);border-radius:12px;padding:0.9rem 1rem;">
+          <p style="font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--cinza-texto);margin-bottom:0.5rem;">Regra 1 — maioria: + LY</p>
+          <p style="font-size:0.9rem;color:var(--preto);">quick → <strong style="color:var(--azul);">quickly</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">slow → <strong style="color:var(--azul);">slowly</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">serious → <strong style="color:var(--azul);">seriously</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">careful → <strong style="color:var(--azul);">carefully</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">loud → <strong style="color:var(--azul);">loudly</strong></p>
+        </div>
+
+        <div style="background:var(--fundo);border-radius:12px;padding:0.9rem 1rem;">
+          <p style="font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--cinza-texto);margin-bottom:0.5rem;">Regra 2 — termina em Y: tira Y + ILY</p>
+          <p style="font-size:0.9rem;color:var(--preto);">happy → <strong style="color:var(--azul);">happily</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">angry → <strong style="color:var(--azul);">angrily</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">easy → <strong style="color:var(--azul);">easily</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">clumsy → <strong style="color:var(--azul);">clumsily</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">nervous → <strong style="color:var(--azul);">nervously</strong></p>
+        </div>
+
+        <div style="background:var(--fundo);border-radius:12px;padding:0.9rem 1rem;">
+          <p style="font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--cinza-texto);margin-bottom:0.5rem;">Regra 3 — irregulares (não mudam!)</p>
+          <p style="font-size:0.9rem;color:var(--preto);">fast → <strong style="color:var(--terra);">fast</strong> <span style="color:var(--cinza-texto);font-size:0.8rem;">(não fastly!)</span></p>
+          <p style="font-size:0.9rem;color:var(--preto);">hard → <strong style="color:var(--terra);">hard</strong> <span style="color:var(--cinza-texto);font-size:0.8rem;">(não hardly!)</span></p>
+          <p style="font-size:0.9rem;color:var(--preto);">good → <strong style="color:var(--terra);">well</strong> <span style="color:var(--cinza-texto);font-size:0.8rem;">(irregular!)</span></p>
+          <p style="font-size:0.9rem;color:var(--preto);">bad → <strong style="color:var(--terra);">badly</strong></p>
+          <p style="font-size:0.9rem;color:var(--preto);">late → <strong style="color:var(--terra);">late</strong> <span style="color:var(--cinza-texto);font-size:0.8rem;">(não lately!)</span></p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- DÚVIDA 2 — POSIÇÃO -->
+  <div style="background:var(--branco);border-radius:16px;overflow:hidden;margin-bottom:1.25rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+    <div style="background:var(--verde);padding:0.85rem 1.25rem;display:flex;align-items:center;gap:0.75rem;">
+      <span style="font-size:1.2rem;">2️⃣</span>
+      <span style="font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff;">Where does the adverb go?</span>
+      <span style="margin-left:auto;background:rgba(255,255,255,0.2);color:#fff;font-size:0.62rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.2rem 0.65rem;border-radius:20px;">posição na frase</span>
+    </div>
+    <div style="padding:1.25rem;">
+      <div style="display:flex;flex-direction:column;gap:0.65rem;margin-bottom:1rem;">
+
+        <div style="background:#f0fdf4;border-radius:10px;padding:0.85rem 1rem;border-left:3px solid var(--verde);">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--verde);margin-bottom:0.35rem;">✅ Depois do verbo</p>
+          <p style="font-size:0.95rem;color:var(--preto);">She <strong>dances</strong> <strong style="color:var(--azul);">slowly</strong>.</p>
+          <p style="font-size:0.95rem;color:var(--preto);">He <strong>speaks</strong> <strong style="color:var(--azul);">quietly</strong>.</p>
+          <p style="font-size:0.95rem;color:var(--preto);">They <strong>work</strong> <strong style="color:var(--azul);">hard</strong>.</p>
+        </div>
+
+        <div style="background:#f0fdf4;border-radius:10px;padding:0.85rem 1rem;border-left:3px solid var(--verde);">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--verde);margin-bottom:0.35rem;">✅ Depois do objeto</p>
+          <p style="font-size:0.95rem;color:var(--preto);">She <strong>does her job</strong> <strong style="color:var(--azul);">carefully</strong>.</p>
+          <p style="font-size:0.95rem;color:var(--preto);">He <strong>drives the car</strong> <strong style="color:var(--azul);">fast</strong>.</p>
+        </div>
+
+        <div style="background:#fef2f2;border-radius:10px;padding:0.85rem 1rem;border-left:3px solid #ef4444;">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#dc2626;margin-bottom:0.35rem;">❌ Não fica entre o verbo e o objeto</p>
+          <p style="font-size:0.95rem;color:#991b1b;text-decoration:line-through;">She dances slowly the tango.</p>
+          <p style="font-size:0.95rem;color:var(--verde);">✅ She dances the tango <strong>slowly</strong>.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- DÚVIDA 3 — ADJETIVO VS ADVÉRBIO -->
+  <div style="background:var(--branco);border-radius:16px;overflow:hidden;margin-bottom:1.25rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+    <div style="background:var(--terra);padding:0.85rem 1.25rem;display:flex;align-items:center;gap:0.75rem;">
+      <span style="font-size:1.2rem;">3️⃣</span>
+      <span style="font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff;">Adjective or Adverb?</span>
+      <span style="margin-left:auto;background:rgba(255,255,255,0.2);color:#fff;font-size:0.62rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.2rem 0.65rem;border-radius:20px;">a diferença</span>
+    </div>
+    <div style="padding:1.25rem;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1rem;">
+
+        <div style="background:#eff6ff;border-radius:12px;padding:1rem;border-top:3px solid var(--azul);">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--azul);margin-bottom:0.6rem;">Adjective — descreve NOUN</p>
+          <p style="font-size:0.92rem;color:var(--preto);margin-bottom:0.35rem;">She is <strong style="color:var(--azul);">quick</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Ela é rápida. (quem é ela?)</span></p>
+          <p style="font-size:0.92rem;color:var(--preto);margin-bottom:0.35rem;">He is <strong style="color:var(--azul);">serious</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Ele é sério.</span></p>
+          <p style="font-size:0.92rem;color:var(--preto);">The dodos are <strong style="color:var(--azul);">loud</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Os dodôs são barulhentos.</span></p>
+        </div>
+
+        <div style="background:#fff7ed;border-radius:12px;padding:1rem;border-top:3px solid var(--terra);">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--terra);margin-bottom:0.6rem;">Adverb — descreve VERB</p>
+          <p style="font-size:0.92rem;color:var(--preto);margin-bottom:0.35rem;">She moves <strong style="color:var(--terra);">quickly</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Ela se move rapidamente. (como?)</span></p>
+          <p style="font-size:0.92rem;color:var(--preto);margin-bottom:0.35rem;">He acts <strong style="color:var(--terra);">seriously</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Ele age de forma séria.</span></p>
+          <p style="font-size:0.92rem;color:var(--preto);">The dodos speak <strong style="color:var(--terra);">loudly</strong>.<br><span style="font-size:0.8rem;color:var(--cinza-texto);">Os dodôs falam alto.</span></p>
+        </div>
+
+      </div>
+      <div style="background:var(--fundo);border-radius:10px;padding:0.85rem 1rem;font-size:0.88rem;color:var(--preto);line-height:1.6;">
+        💡 <strong>Pergunta rápida:</strong> Estou descrevendo <em>uma pessoa ou coisa</em>? → adjective. Estou descrevendo <em>uma ação</em>? → adverb.
+      </div>
+    </div>
+  </div>
+
+  <!-- VOCABULÁRIO -->
+  <div style="background:var(--branco);border-radius:16px;overflow:hidden;margin-bottom:1.25rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+    <div style="background:var(--preto);padding:0.85rem 1.25rem;display:flex;align-items:center;gap:0.75rem;">
+      <span style="font-size:1.2rem;">📋</span>
+      <span style="font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff;">Vocabulary — all adverbs in this class</span>
+    </div>
+    <div style="padding:1.25rem;">
+      <div style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.88rem;">
+          <thead>
+            <tr style="background:var(--fundo);">
+              <th style="padding:0.6rem 0.85rem;text-align:left;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--cinza-texto);">Adjective</th>
+              <th style="padding:0.6rem 0.85rem;text-align:left;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--azul);">Adverb</th>
+              <th style="padding:0.6rem 0.85rem;text-align:left;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--cinza-texto);">Tradução</th>
+              <th style="padding:0.6rem 0.85rem;text-align:left;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--cinza-texto);">Exemplo rápido</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${[
+              ['quick','quickly','rapidamente','She runs quickly.'],
+              ['slow','slowly','devagar','He moves slowly.'],
+              ['careful','carefully','cuidadosamente','Drive carefully.'],
+              ['serious','seriously','seriamente','She dances seriously.'],
+              ['confident','confidently','com confiança','She speaks confidently.'],
+              ['quiet','quietly','quietamente','He walks quietly.'],
+              ['cold','coldly','friamente','She acts coldly.'],
+              ['graceful','gracefully','graciosamente','Wednesday dances gracefully.'],
+              ['intense','intensely','intensamente','She stares intensely.'],
+              ['loud','loudly','alto / barulhento','The dodos speak loudly.'],
+              ['careless','carelessly','descuidadamente','They act carelessly.'],
+              ['nervous','nervously','nervosamente','He reacts nervously.'],
+              ['clumsy','clumsily','desajeitadamente','The dodos fall clumsily.'],
+              ['hard','hard ⚠️','muito / com esforço','She works hard.'],
+              ['fast','fast ⚠️','rápido','The dodos run fast.'],
+              ['good','well ⚠️','bem','He speaks well.'],
+              ['bad','badly','mal','They work badly.'],
+              ['patient','patiently','pacientemente','She listens patiently.'],
+            ].map((r,i) => `<tr style="border-bottom:1px solid var(--fundo);${i%2===0?'background:#fafaf8;':''}">
+              <td style="padding:0.55rem 0.85rem;color:var(--cinza-texto);">${r[0]}</td>
+              <td style="padding:0.55rem 0.85rem;font-weight:700;color:var(--azul);">${r[1]}</td>
+              <td style="padding:0.55rem 0.85rem;color:var(--cinza-texto);font-style:italic;">${r[2]}</td>
+              <td style="padding:0.55rem 0.85rem;color:var(--preto);font-style:italic;">${r[3]}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.78rem;color:var(--cinza-texto);margin-top:0.75rem;">⚠️ = irregular — não adiciona -ly</p>
+    </div>
+  </div>
+
+  <!-- CHUNKS -->
+  <div style="background:var(--branco);border-radius:16px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+    <div style="background:var(--mostarda);padding:0.85rem 1.25rem;display:flex;align-items:center;gap:0.75rem;">
+      <span style="font-size:1.2rem;">💬</span>
+      <span style="font-family:'DM Serif Display',serif;font-size:1.1rem;color:#fff;">Chunks — expressões prontas</span>
+    </div>
+    <div style="padding:1.25rem;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0.65rem;">
+        ${[
+          ['She acts really slowly.','Ela age muito devagar.'],
+          ['He speaks so quietly!','Ele fala tão baixinho!'],
+          ['I work better alone.','Eu trabalho melhor sozinha.'],
+          ['I tend to react nervously.','Eu costumo reagir nervosamente.'],
+          ['She does everything confidently.','Ela faz tudo com confiança.'],
+          ['They move so carelessly!','Eles se movem tão descuidadamente!'],
+          ['I try to speak more slowly.','Eu tento falar mais devagar.'],
+          ['He drives really fast.','Ele dirige muito rápido.'],
+          ['I do it quickly because…','Eu faço rápido porque…'],
+          ['Honestly, I work really hard.','Honestamente, eu trabalho muito.'],
+          ['I'm learning slowly but surely.','Estou aprendendo devagar, mas com certeza.'],
+          ['I'm more like Wednesday because…','Sou mais parecida com Wednesday porque…'],
+        ].map(([en,pt]) => `
+          <div style="background:var(--fundo);border-radius:10px;padding:0.85rem 1rem;">
+            <p style="font-weight:700;color:var(--azul);font-size:0.9rem;margin-bottom:0.2rem;">${en}</p>
+            <p style="font-size:0.78rem;color:var(--cinza-texto);font-style:italic;">${pt}</p>
+          </div>`).join('')}
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════ -->
+<!-- CLIPS -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="clips">
+  <div class="section-header">
+    <p class="eyebrow">Watch & Describe</p>
+    <h2 class="section-title">Observe os personagens</h2>
+    <p class="section-desc">Assista cada clipe e use os advérbios para descrever como os personagens agem. As perguntas têm 3 níveis — responda até onde se sentir confortável!</p>
+  </div>
+
+  <!-- WEDNESDAY -->
+  <div class="clip-card">
+    <div class="clip-header wed-style">
+      <span style="font-size:1.4rem">🖤</span>
+      <div>
+        <p class="clip-title">Wednesday — Dance Scene</p>
+        <p class="clip-meta">Netflix · Wednesday Season 1, Ep. 4 · 2022</p>
+      </div>
+      <span class="clip-tag tag-wed">slowly · intensely · gracefully</span>
+    </div>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/0DufMegZZ7M?rel=0&modestbranding=1" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <div style="padding:0.6rem 1.25rem;background:var(--branco);border-bottom:1px solid var(--fundo);">
+      <a href="https://www.youtube.com/watch?v=0DufMegZZ7M" target="_blank" style="display:inline-flex;align-items:center;gap:0.4rem;color:var(--terra);font-size:0.82rem;font-weight:700;text-decoration:none;">▶ Open on YouTube ↗</a>
+    </div>
+    <div class="clip-body">
+      <p class="clip-task">🎯 Use esses advérbios para descrever Wednesday</p>
+      <div class="adverb-chips">
+        <span class="chip chip-wed">slowly</span>
+        <span class="chip chip-wed">intensely</span>
+        <span class="chip chip-wed">gracefully</span>
+        <span class="chip chip-wed">seriously</span>
+        <span class="chip chip-wed">confidently</span>
+        <span class="chip chip-wed">quietly</span>
+        <span class="chip chip-wed">coldly</span>
+      </div>
+
+      <p class="q-section-label">Perguntas em camadas — responda até onde quiser</p>
+
+      <!-- Q1 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">How does Wednesday move in this scene — quickly or slowly?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">Why do you think she moves that way? What does it say about her personality?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">Do you know someone in real life who acts like Wednesday — seriously, quietly, confidently? How do they behave in social situations?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">Does Wednesday dance happily or seriously?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">How do you usually dance — confidently or nervously? Do you prefer to dance alone or with people?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">Wednesday dances differently from everyone else. Have you ever done something differently from everyone around you? How did that make you feel?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">Does Wednesday pay attention to the other students — or does she ignore them completely?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">Wednesday acts coldly and independently. Do you think that's a good thing or a bad thing? Why?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">In your culture, how do people usually behave in social events — loudly and openly, or quietly and calmly? How do you personally prefer to act?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ICE AGE -->
+  <div class="clip-card">
+    <div class="clip-header dodo-style">
+      <span style="font-size:1.4rem">🦤</span>
+      <div>
+        <p class="clip-title">Ice Age — Sid vs. The Dodos</p>
+        <p class="clip-meta">20th Century Fox · Ice Age (2002)</p>
+      </div>
+      <span class="clip-tag tag-dodo">quickly · badly · clumsily</span>
+    </div>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/cS_hFqQ2B0A?rel=0&modestbranding=1" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <div style="padding:0.6rem 1.25rem;background:var(--branco);border-bottom:1px solid var(--fundo);display:flex;gap:1.25rem;flex-wrap:wrap;">
+      <a href="https://www.youtube.com/watch?v=cS_hFqQ2B0A" target="_blank" style="display:inline-flex;align-items:center;gap:0.4rem;color:var(--terra);font-size:0.82rem;font-weight:700;text-decoration:none;">▶ Open on YouTube ↗</a>
+      <a href="https://www.youtube.com/watch?v=yRq2jzo8l7A" target="_blank" style="display:inline-flex;align-items:center;gap:0.4rem;color:var(--cinza-texto);font-size:0.82rem;font-weight:600;text-decoration:none;">🔗 Clipe alternativo ↗</a>
+    </div>
+    <div class="clip-body">
+      <p class="clip-task">🎯 Use esses advérbios para descrever os Dodos</p>
+      <div class="adverb-chips">
+        <span class="chip chip-dodo">quickly</span>
+        <span class="chip chip-dodo">badly</span>
+        <span class="chip chip-dodo">loudly</span>
+        <span class="chip chip-dodo">carelessly</span>
+        <span class="chip chip-dodo">nervously</span>
+        <span class="chip chip-dodo">clumsily</span>
+        <span class="chip chip-dodo">fast</span>
+      </div>
+
+      <p class="q-section-label">Perguntas em camadas</p>
+
+      <!-- Q1 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">Do the dodos move carefully or carelessly?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">Do you think the dodos work well as a team? Why or why not?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">Have you ever worked in a group where people didn't work well together? What happened? How did you feel?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">Do the dodos react quickly or slowly when Sid arrives?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">The dodos react quickly but badly. Do you think it's better to react fast and make mistakes, or react slowly and be more careful?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">In your own life, do you tend to make decisions quickly or slowly? Give an example of a time you made a fast decision. Was it a good decision?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="q-card">
+        <div class="q-base">
+          <span class="q-level-badge badge-green">Base</span>
+          <span class="q-text">Do the dodos speak loudly or quietly?</span>
+        </div>
+        <div class="q-layers">
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-yellow">Go on</span>
+            <span class="q-layer-text">Are you more like the dodos — loud and chaotic — or more like Wednesday — quiet and controlled? In what situations?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+          <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+            <span class="q-level-badge badge-red">Further</span>
+            <span class="q-layer-text">The dodos are chaotic but fun. Do you think your personality changes depending on the situation — like being loud with friends but quiet at work? How?</span>
+            <span class="reveal-hint">tap to reveal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════ -->
+<!-- COMPARE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="compare">
+  <div class="section-header">
+    <p class="eyebrow">Contrast</p>
+    <h2 class="section-title">Wednesday vs. Dodos</h2>
+    <p class="section-desc">Dois personagens completamente opostos. Compare e discuta!</p>
+  </div>
+
+  <div class="compare-grid">
+    <div class="compare-card wed-card">
+      <p class="compare-name">🖤 Wednesday</p>
+      <ul class="compare-adverbs">
+        <li>moves <strong>slowly</strong></li>
+        <li>dances <strong>seriously</strong></li>
+        <li>speaks <strong>quietly</strong></li>
+        <li>acts <strong>coldly</strong></li>
+        <li>works <strong>independently</strong></li>
+        <li>thinks <strong>carefully</strong></li>
+      </ul>
+    </div>
+    <div class="compare-card dodo-card">
+      <p class="compare-name">🦤 The Dodos</p>
+      <ul class="compare-adverbs">
+        <li>move <strong>quickly</strong></li>
+        <li>react <strong>carelessly</strong></li>
+        <li>speak <strong>loudly</strong></li>
+        <li>act <strong>nervously</strong></li>
+        <li>work <strong>badly</strong> as a team</li>
+        <li>fall <strong>clumsily</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="q-section-label">Perguntas de comparação</p>
+
+  <div class="q-card">
+    <div class="q-base">
+      <span class="q-level-badge badge-green">Base</span>
+      <span class="q-text">Which character do you prefer — Wednesday or the dodos? Why?</span>
+    </div>
+    <div class="q-layers">
+      <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+        <span class="q-level-badge badge-yellow">Go on</span>
+        <span class="q-layer-text">Which character is more like you in real life? Give an example using an adverb: "I am more like Wednesday because I work carefully / quietly…"</span>
+        <span class="reveal-hint">tap to reveal</span>
+      </div>
+      <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+        <span class="q-level-badge badge-red">Further</span>
+        <span class="q-layer-text">Do you think people can change how they act? For example, can someone who acts carelessly learn to act more carefully? Have you ever changed how you do something?</span>
+        <span class="reveal-hint">tap to reveal</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-base">
+      <span class="q-level-badge badge-green">Base</span>
+      <span class="q-text">Wednesday acts seriously. The dodos act carelessly. Which way is better for working?</span>
+    </div>
+    <div class="q-layers">
+      <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+        <span class="q-level-badge badge-yellow">Go on</span>
+        <span class="q-layer-text">At your job or at home, do you work more carefully like Wednesday or more quickly and carelessly like the dodos? What's the result?</span>
+        <span class="reveal-hint">tap to reveal</span>
+      </div>
+      <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+        <span class="q-level-badge badge-red">Further</span>
+        <span class="q-layer-text">Some jobs need you to act quickly, others need you to act carefully. What kind of job do you have — or want to have — and what adverbs describe how you should work in that job?</span>
+        <span class="reveal-hint">tap to reveal</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════ -->
+<!-- HOT SEAT -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="hotseat">
+  <div class="section-header">
+    <p class="eyebrow">Role-Play</p>
+    <h2 class="section-title">🔥 Hot Seat</h2>
+    <p class="section-desc">Uma aluna escolhe um personagem e <em>vira</em> esse personagem. O grupo faz perguntas. Responda usando advérbios!</p>
+  </div>
+
+  <div class="info-box">
+    💡 <strong>Como jogar:</strong> A aluna no Hot Seat escolhe um personagem abaixo. Ela responde COMO esse personagem — usando advérbios na resposta. O grupo faz as perguntas. Depois trocam!
+  </div>
+
+  <div class="hot-seat-area">
+    <p class="q-section-label">Escolha o personagem</p>
+    <div class="character-selector">
+      <button class="char-btn" onclick="selectChar(this, 'wed')" id="btn-wed">🖤 Wednesday</button>
+      <button class="char-btn" onclick="selectChar(this, 'dodo')" id="btn-dodo">🦤 A Dodo Bird</button>
+      <button class="char-btn" onclick="selectChar(this, 'you')" id="btn-you">🙋 Você mesma</button>
+    </div>
+
+    <p class="q-section-label">Perguntas para o grupo fazer</p>
+    <div class="hot-seat-questions" id="hs-questions">
+      <div class="hs-q">👉 Escolha um personagem acima para ver as perguntas.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════ -->
+<!-- MY LIFE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="mylife">
+  <div class="section-header">
+    <p class="eyebrow">Free Conversation</p>
+    <h2 class="section-title">My Life, My Adverbs</h2>
+    <p class="section-desc">Agora esquece os personagens — fala sobre você! Clique no card para ver mais perguntas e continuar a conversa.</p>
+  </div>
+
+  <div class="mylife-grid">
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">🌅</div>
+      <p class="mylife-q">How do you wake up in the morning — <strong>quickly</strong> or <strong>slowly</strong>?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">Do you get ready quickly or slowly?</p>
+        <p class="mylife-layer">Are you a morning person? Do you move fast or slow before coffee?</p>
+        <p class="mylife-layer">Describe your whole morning routine using at least 3 adverbs.</p>
+      </div>
+    </div>
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">🚗</div>
+      <p class="mylife-q">Do you drive — or travel — <strong>carefully</strong> or <strong>fast</strong>?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">Do you think you drive well or badly?</p>
+        <p class="mylife-layer">Who in your family drives the most carefully? And who drives the fastest?</p>
+        <p class="mylife-layer">Have you ever been scared in a car because someone drove badly? What happened?</p>
+      </div>
+    </div>
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">💼</div>
+      <p class="mylife-q">Do you work <strong>hard</strong> or do you work <strong>quickly</strong>?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">Do you finish tasks carefully or quickly? What's the result?</p>
+        <p class="mylife-layer">Describe how your boss or colleague works — use 2 adverbs.</p>
+        <p class="mylife-layer">Do you think it's better to work hard and slowly, or fast and make more mistakes? Why?</p>
+      </div>
+    </div>
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">🗣️</div>
+      <p class="mylife-q">Do you speak English <strong>nervously</strong> or <strong>confidently</strong>?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">Do you speak more slowly or quickly in English compared to Portuguese?</p>
+        <p class="mylife-layer">When do you feel more confident in English — with friends, or with strangers?</p>
+        <p class="mylife-layer">How has your English changed? Do you speak more confidently now than before? Give an example.</p>
+      </div>
+    </div>
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">🍽️</div>
+      <p class="mylife-q">Do you eat <strong>slowly</strong> and enjoy your food, or <strong>quickly</strong> because you're busy?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">Do you cook carefully or quickly? Do you like cooking?</p>
+        <p class="mylife-layer">Who cooks the best in your family? How do they cook — patiently, creatively, quickly?</p>
+        <p class="mylife-layer">Describe a meal you love — use adverbs to describe how it's made and how you eat it.</p>
+      </div>
+    </div>
+
+    <div class="mylife-card" onclick="toggleMylife(this)">
+      <div class="mylife-emoji">😴</div>
+      <p class="mylife-q">Do you sleep <strong>well</strong> or <strong>badly</strong>? Do you fall asleep quickly?</p>
+      <p class="mylife-open-hint">tap for more →</p>
+      <div class="mylife-layers">
+        <p class="mylife-layer">What do you do when you sleep badly — do you get up immediately or stay in bed quietly?</p>
+        <p class="mylife-layer">How does sleeping badly affect your day? Do you work more slowly? Do you speak more quietly?</p>
+        <p class="mylife-layer">Describe your perfect night — what do you do before bed? How do you feel when you finally sleep well?</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ═══════════════════════════════════════ -->
+<!-- REAL TALK -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section" id="realtalk">
+  <div class="real-talk">
+    <p class="real-talk-eyebrow">🎯 Real Talk Final</p>
+    <h2>"Tell me about yourself — how do you do everything?"</h2>
+    <p class="real-talk-desc">Cada aluna fala por 1–2 minutos. Descreva seu dia, sua personalidade, sua vida — usando advérbios. Depois o grupo faz 2 perguntas.</p>
+
+    <div class="model-answer">
+      <strong>Resposta modelo:</strong><br><br>
+      "OK, so… I wake up <strong>slowly</strong> every morning — I'm definitely not a morning person! I get ready <strong>quickly</strong> because I'm usually late. I drive <strong>carefully</strong> to work — I don't like to drive fast. At work, I try to work <strong>hard</strong> and do everything <strong>carefully</strong>. I speak English a little <strong>nervously</strong> sometimes, but I think I'm getting better — I'm learning <strong>slowly but surely</strong>. At home, I cook <strong>slowly</strong> because I love it. And I sleep <strong>really well</strong> — usually!"
+    </div>
+
+    <p style="font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:0.75rem;">Use esses chunks na sua resposta:</p>
+    <div class="chunks-row">
+      <span class="chunk-pill">I do it quickly because…</span>
+      <span class="chunk-pill">I tend to act…</span>
+      <span class="chunk-pill">I'm learning slowly but surely</span>
+      <span class="chunk-pill">Honestly, I work really hard</span>
+      <span class="chunk-pill">I usually speak confidently when…</span>
+      <span class="chunk-pill">I'm more like Wednesday / the dodos because…</span>
+    </div>
+  </div>
+
+  <div class="warn-box">
+    ⭐ <strong>Lição de casa:</strong> Grave um áudio de 60 segundos respondendo: <em>"Who are you more like — Wednesday or the dodos? Use 5 adverbs to describe yourself."</em>
+  </div>
+</div>
+
+<footer>
+  Protocolo do Inglês · Módulo 04 · Adverbs of Manner · Conversation Class Part 2
+</footer>
+
+<script>
+// ── Layer reveal ──────────────────────────────────────────────
+function revealLayer(el) {
+  if (el.classList.contains('hidden-layer')) {
+    el.classList.remove('hidden-layer');
+    el.classList.add('revealed');
+    const hint = el.querySelector('.reveal-hint');
+    if (hint) hint.remove();
+  }
+}
+
+// ── My Life toggle ────────────────────────────────────────────
+function toggleMylife(card) {
+  card.classList.toggle('open');
+}
+
+// ── Hot Seat ──────────────────────────────────────────────────
+const hsData = {
+  wed: {
+    cls: 'active-wed',
+    questions: [
+      { base: "Wednesday, how do you usually walk — quickly or slowly?", go: "Why do you walk that way? Is it because you're serious or because you don't care about other people?", further: "Do you think people judge you because of how you act? How does that make you feel?" },
+      { base: "Wednesday, do you have many friends? How do you treat them?", go: "Do you speak kindly to your friends or coldly? Give an example.", further: "Is it possible to care deeply about someone but still act coldly? How do you show love?" },
+      { base: "Wednesday, how do you work on a problem — quickly or carefully?", go: "Do you prefer to work alone or with others? Why?", further: "When you work with others who don't think carefully, what do you do? How do you react?" },
+    ]
+  },
+  dodo: {
+    cls: 'active-dodo',
+    questions: [
+      { base: "Dodo, how do you move — slowly and carefully or quickly and carelessly?", go: "Do you think that's a good thing or a bad thing? Why?", further: "Has being too fast or careless ever caused you a big problem? What happened?" },
+      { base: "Dodo, do you work well with your team?", go: "When your team makes mistakes, what do you do — do you react calmly or nervously?", further: "Do you think teamwork is more important than working well alone? Why?" },
+      { base: "Dodo, do you talk loudly or quietly?", go: "Do you think being loud is good or bad? When is it a problem?", further: "Are you a naturally loud or quiet person? How does your volume change in different situations?" },
+    ]
+  },
+  you: {
+    cls: 'active-you',
+    questions: [
+      { base: "Are you more like Wednesday or the dodos in your daily life?", go: "Give 2 examples from your real life using adverbs — how do you work, talk, move?", further: "Do you think your personality is the same everywhere — at work, at home, with friends — or does it change? How?" },
+      { base: "How do you react when something goes wrong — calmly or nervously?", go: "Give an example of a real situation where things went wrong. How did you react?", further: "Do you think you react differently now compared to 5 years ago? What changed?" },
+      { base: "How do you usually talk to people you don't know well — confidently or shyly?", go: "Does it depend on the situation? When are you most confident? When are you most quiet?", further: "Is being shy or quiet always a bad thing? Can you think of a situation where acting quietly or carefully is actually better?" },
+    ]
+  }
+};
+
+function selectChar(btn, char) {
+  document.querySelectorAll('.char-btn').forEach(b => {
+    b.className = 'char-btn';
+  });
+
+  const data = hsData[char];
+  btn.classList.add(data.cls);
+  currentChar = char;
+
+  const container = document.getElementById('hs-questions');
+  container.innerHTML = '';
+
+  data.questions.forEach((q, i) => {
+    const card = document.createElement('div');
+    card.className = 'q-card';
+    card.innerHTML = `
+      <div class="q-base">
+        <span class="q-level-badge badge-green">Base</span>
+        <span class="q-text">${q.base}</span>
+      </div>
+      <div class="q-layers">
+        <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+          <span class="q-level-badge badge-yellow">Go on</span>
+          <span class="q-layer-text">${q.go}</span>
+          <span class="reveal-hint">tap to reveal</span>
+        </div>
+        <div class="q-layer hidden-layer" onclick="revealLayer(this)">
+          <span class="q-level-badge badge-red">Further</span>
+          <span class="q-layer-text">${q.further}</span>
+          <span class="reveal-hint">tap to reveal</span>
+        </div>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+</script>
+</body>
+</html>
